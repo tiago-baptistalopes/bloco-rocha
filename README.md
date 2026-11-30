@@ -1,24 +1,64 @@
-# bloco-rocha
-Financial Modelling - Group R
+# BlocoRocha
 
-Preparing a prospectus for a retail mutual fund investor. This is a multi-asset play hedge fund starting 2005/01/25.
+Financial Modeling (2270), Nova School of Business and Economics – Group R
 
-1. Identify your target clientele, such as retail investors, wealth managers or institutional investors.Explain their objectives, horizon and attitude to risk.
+BlocoRocha is a fictional asset manager. We design two rules-based global equity funds for a euro-based retail investor, backtest them in Python and present them in an investor prospectus and a website.
 
-- Our **target client** is an **EU-based retail investor** aged 30 to 45, with stable employment, a middle to upper-middle income and an emergency fund held outside their investment portfolio. The client already holds €10,000 in low- to moderate-risk ETFs and wants to allocate 25–30% of this portfolio (€2,500–€3,000) to a higher-risk strategy. The existing ETFs remain the stable core of their wealth, while our strategy is its growth-oriented component.
+- **Website (Streamlit):** https://bloco-rocha-rvpcytzk7lvs5rokcgcafr.streamlit.app/
+- **Notebook submitted with the prospectus:** [`notebooks/A07_momentum_growth_filter.ipynb`](notebooks/A07_momentum_growth_filter.ipynb). Notebooks A01–A06 are earlier versions, kept for the record.
 
-- **Objectives.** The **client's goal** is **long-term wealth accumulation**. Depending on their personal plans, this capital may support financial independence and early retirement, help their children buy a first home, or simply grow their wealth. The **client seeks a higher long-term return than their current ETF portfolio** provides. Regular income and short-term capital preservation are not priorities for this allocation.
+## Target client
 
-- **Horizon.** The **client invests over 20 years**, starting **with a single initial investment** and keeping the **option to add capital once a year**. Our backtest assumes the initial investment only. Since this money is not needed for living expenses, the client does not have to sell during market downturns, and temporary losses need not be realised.
+An **EU-based retail investor** aged 30 to 45, with stable employment, a middle to upper-middle income and an emergency fund held outside their investment portfolio. The client already holds €10,000 in low- to moderate-risk ETFs and allocates 25–30% of this portfolio (€2,500–€3,000) to a higher-risk strategy; the ETFs remain the stable core.
 
-- **Attitude to risk.** The **client is willing to take more risk** than in their current portfolio in exchange for **higher expected long-term returns**. We translate this into two targets. First, the portfolio should fall within **class 4 of the Summary Risk Indicator** (SRI) used in EU key information documents, which corresponds to an annualised (VaR-equivalent) **volatility of 12–20%** (Commission Delegated Regulation (EU) 2017/653, Annex II). Second, the client is prepared to see this allocation **fall by up to 35% from its peak** without selling. This willingness is matched by the capacity to bear risk: a stable income, an emergency fund and a 20-year horizon. In addition, the **strategy represents only 25–30%** of the client's portfolio, so a large temporary loss would not affect their standard of living.
+- **Objective:** long-term wealth accumulation, with a higher long-term return than the current ETF portfolio.
+- **Horizon:** 20 years, single initial investment (optional annual top-ups are not modelled).
+- **Attitude to risk:** willing to take more risk than in the current portfolio. Targets: Summary Risk Indicator class 4 (value-at-risk-equivalent volatility of 12–20%, Commission Delegated Regulation (EU) 2017/653, Annex II) and a maximum fall of 35% from peak. The backtest breaches the drawdown limit; the prospectus discusses it.
 
-2. State the underlying assets held in your portfolio and explain why they suit those clients.
+## The funds
 
-- High momentum growth companies equity and corporate issues in Europe and the US. A selection of volatility prone high-yield rising industries including biotechnology, robotics, digital services and artificial intelligence. Entry at early growth and expansion phases of a company targeting small and mid-caps in the two geographies, suiting long-term risk-tolerant investors with non-emergency holdings already participating in the market through a passive exchange-traded fund or high-dividend stocks.
-- The portfolio rebalancing decisions stated hereafter imply that the fund does not hold the same set of assets at all time, adjusting weights or closing postions entirely. Some of the invested companies are Nokia, Apple, Nvidia, ASML, SAP.
-- The fund is euro denominated and hedges dollar denominated positions. 
+| Item | Rule |
+|---|---|
+| Assets | Equities only: dollar-listed United States and euro-listed European companies worth at least €1.5 billion at launch (2005-01-25) |
+| Global Equity Early Growth | 50 holdings. Entry: top quartile of 12-1 month momentum and top half of price-to-book, filled to 50 by combined rank. Exit: debt-to-equity up 100% or more year on year, or price-to-book up 10% or less over 12 months |
+| Global Equity Momentum Growth | Every company passing both entry filters each month, no exit rules |
+| Weights and rebalancing | Equal weights, reset monthly on the 25th (or the next trading day) |
+| Currency | Euro; dollar positions hedged into euros, including the hedging carry |
+| Costs | 10 basis points per euro traded; share classes E (3% entry, 1.5% management), F (management fee only) and G (management fee and 1% exit), set to give the same 20-year outcome |
+| Benchmark | S&P 500 total return, hedged into euros |
+| Information | Annual accounts used only six months after the fiscal year-end |
 
+## Run the notebook (Google Colab)
 
-**AI Disclosure**:
-Generative AI disclosure. We used generative AI to help with code, code review and writing. We did not use it to formulate the strategy: the target client, the assets, the allocation rule and the benchmark are our own.
+1. Open the notebook with its **Open in Colab** badge and click **Runtime → Run all**.
+2. Compustat data come from Wharton Research Data Services (WRDS): store `WRDS_USERNAME` and `WRDS_PASSWORD` as Colab secrets, or type them when asked, and approve the Duo notification.
+3. All other data come from APIs at run time (Yahoo Finance via `yfinance`, European Central Bank Data Portal). No data files are needed. The sample period is set by `START` and `END` in Section 0.
+
+## Run the website locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The website reads the files in `app_data/`, which the notebook writes (Section 9). It does not download data itself.
+
+## Update the website data
+
+1. Run the notebook in Colab to the end. The last cell downloads `app_data.zip`.
+2. Unzip it and upload the five files (`nav.csv`, `holdings.csv`, `securities.csv`, `classes.csv`, `meta.json`) to the `app_data/` folder of this repository, replacing the old ones, and commit to `main`.
+3. Streamlit Community Cloud redeploys the app from `main` within a few minutes. If the figures do not change, open the app's **Manage app** menu and choose **Reboot app**.
+
+## Repository
+
+| Path | Content |
+|---|---|
+| `notebooks/` | Backtest notebooks; A07 is the final version |
+| `app.py`, `bloco/` | Streamlit website |
+| `app_data/` | Data exported by the notebook for the website (derived series only, no raw Compustat data) |
+| `assets/`, `.streamlit/` | Logo and website theme |
+| `requirements.txt` | Website dependencies |
+
+## AI disclosure
+
+We used generative AI to help with code, code review and writing. We did not use it to formulate the strategy: the target client, the assets, the allocation rule and the benchmark are our own.

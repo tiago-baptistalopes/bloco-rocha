@@ -1,49 +1,67 @@
 ticker,region,name,sector,industry
 A,US,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research
+A3M.MC,EU,"Atresmedia Corporación de Medios de Comunicación, S.A.",Communication Services,Entertainment
+AAP,US,"Advance Auto Parts, Inc.",Consumer Cyclical,Auto Parts
+AAPL,US,Apple Inc.,Technology,Consumer Electronics
+AB,US,AllianceBernstein Holding L.P.,Financial Services,Asset Management
+ABI.BR,EU,Anheuser-Busch InBev SA/NV,Consumer Defensive,Beverages - Brewers
 ABT,US,Abbott Laboratories,Healthcare,Medical Devices
 AC.PA,EU,Accor SA,Consumer Cyclical,Lodging
+ACE.MI,EU,ACEA S.p.A.,Utilities,Utilities - Diversified
 ACS.MC,EU,"ACS, Actividades de Construcción y Servicios, S.A.",Industrials,Engineering & Construction
+ACX.MC,EU,"Acerinox, S.A.",Basic Materials,Steel
+AD,US,"Array Digital Infrastructure, Inc.",Communication Services,Telecom Services
 ADBE,US,Adobe Inc.,Technology,Software - Application
 ADI,US,"Analog Devices, Inc.",Technology,Semiconductors
 ADM,US,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products
 ADP,US,"Automatic Data Processing, Inc.",Technology,Software - Application
+ADS.DE,EU,adidas AG,Consumer Cyclical,Footwear & Accessories
 ADSK,US,"Autodesk, Inc.",Technology,Software - Application
 AEE,US,Ameren Corporation,Utilities,Utilities - Regulated Electric
+AEO,US,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail
 AEP,US,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric
 AES,US,The AES Corporation,Utilities,Utilities - Diversified
+AF.PA,EU,Air France-KLM SA,Industrials,Airlines
+AFG,US,"American Financial Group, Inc.",Financial Services,Insurance - Property & Casualty
 AFL,US,Aflac Incorporated,Financial Services,Insurance - Life
 AGFB.BR,EU,Agfa-Gevaert NV,Industrials,Specialty Industrial Machinery
 AI.PA,EU,L'Air Liquide S.A.,Basic Materials,Specialty Chemicals
 AIR.PA,EU,Airbus SE,Industrials,Aerospace & Defense
-AIZ,US,"Assurant, Inc.",Financial Services,Insurance - Property & Casualty
+AJG,US,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers
 AKZA.AS,EU,Akzo Nobel N.V.,Basic Materials,Specialty Chemicals
 ALL,US,The Allstate Corporation,Financial Services,Insurance - Property & Casualty
+ALWN.AT,EU,Allwyn AG,Consumer Cyclical,Gambling
+AM.PA,EU,Dassault Aviation société anonyme,Industrials,Aerospace & Defense
 AMAT,US,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials
 AMD,US,"Advanced Micro Devices, Inc.",Technology,Semiconductors
-AMG,US,"Affiliated Managers Group, Inc.",Financial Services,Asset Management
+AME,US,"AMETEK, Inc.",Industrials,Specialty Industrial Machinery
 AMGN,US,Amgen Inc.,Healthcare,Drug Manufacturers - General
 AMT,US,American Tower Corporation,Real Estate,REIT - Specialty
+AMZN,US,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail
 AN,US,"AutoNation, Inc.",Consumer Cyclical,Auto & Truck Dealerships
 ANA.MC,EU,"Acciona, S.A.",Industrials,Engineering & Construction
 ANF,US,Abercrombie & Fitch Co.,Consumer Cyclical,Apparel Retail
 APA,US,APA Corporation,Energy,Oil & Gas E&P
 APD,US,"Air Products and Chemicals, Inc.",Basic Materials,Specialty Chemicals
-ARO.DU,EU,Arcandor AG,Consumer Cyclical,Department Stores
-ARW,US,"Arrow Electronics, Inc.",Technology,Electronics & Computer Distribution
+APH,US,Amphenol Corporation,Technology,Electronic Components
 ASML.AS,EU,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials
-ATO.PA,EU,Atos Group,Technology,Information Technology Services
+AU,US,AngloGold Ashanti plc,Basic Materials,Gold
 AVY,US,Avery Dennison Corporation,Consumer Cyclical,Packaging & Containers
 AXP,US,American Express Company,Financial Services,Credit Services
 AZO,US,"AutoZone, Inc.",Consumer Cyclical,Auto Parts
 BA,US,The Boeing Company,Industrials,Aerospace & Defense
+BALL,US,Ball Corporation,Consumer Cyclical,Packaging & Containers
 BAS.DE,EU,BASF SE,Basic Materials,Chemicals
 BAX,US,Baxter International Inc.,Healthcare,Medical Instruments & Supplies
 BAYN.DE,EU,Bayer Aktiengesellschaft,Healthcare,Drug Manufacturers - General
+BB.PA,EU,Société BIC SA,Consumer Defensive,Household & Personal Products
 BBWI,US,"Bath & Body Works, Inc.",Consumer Cyclical,Specialty Retail
 BBY,US,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail
 BC,US,Brunswick Corporation,Consumer Cyclical,Recreational Vehicles
 BDX,US,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies
 BEI.DE,EU,Beiersdorf Aktiengesellschaft,Consumer Defensive,Household & Personal Products
+BEN,US,Franklin Templeton Inc.,Financial Services,Asset Management
+BF-B,US,Brown-Forman Corporation,Consumer Defensive,Beverages - Wineries & Distilleries
 BFH,US,"Bread Financial Holdings, Inc.",Financial Services,Credit Services
 BG,US,Bunge Global SA,Consumer Defensive,Farm Products
 BIIB,US,Biogen Inc.,Healthcare,Drug Manufacturers - General
@@ -51,204 +69,298 @@ BLK,US,"BlackRock, Inc.",Financial Services,Asset Management
 BMY,US,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General
 BN.PA,EU,Danone S.A.,Consumer Defensive,Packaged Foods
 BNY,US,The Bank of New York Mellon Corporation,Financial Services,Banks - Diversified
+BOH,US,Bank of Hawaii Corporation,Financial Services,Banks - Regional
+BOKF,US,BOK Financial Corporation,Financial Services,Banks - Regional
+BOL.PA,EU,Bolloré SE,Communication Services,Entertainment
 BPOP,US,"Popular, Inc.",Financial Services,Banks - Regional
+BRK-B,US,Berkshire Hathaway Inc.,Financial Services,Insurance - Diversified
+BRO,US,"Brown & Brown, Inc.",Financial Services,Insurance Brokers
 BSX,US,Boston Scientific Corporation,Healthcare,Medical Devices
+BWA,US,BorgWarner Inc.,Consumer Cyclical,Auto Parts
 BXP,US,"BXP, Inc.",Real Estate,REIT - Office
 BYD,US,Boyd Gaming Corporation,Consumer Cyclical,Resorts & Casinos
-C,US,Citigroup Inc.,Financial Services,Banks - Diversified
 CA.PA,EU,Carrefour SA,Consumer Defensive,Grocery Stores
 CAG,US,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods
 CAH,US,"Cardinal Health, Inc.",Healthcare,Medical Distribution
+CAKE,US,The Cheesecake Factory Incorporated,Consumer Cyclical,Restaurants
 CAP.PA,EU,Capgemini SE,Technology,Information Technology Services
 CAR,US,"Avis Budget Group, Inc.",Industrials,Rental & Leasing Services
 CAT,US,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery
+CBT,US,Cabot Corporation,Basic Materials,Specialty Chemicals
 CCI,US,Crown Castle Inc.,Real Estate,REIT - Specialty
 CCK,US,"Crown Holdings, Inc.",Consumer Cyclical,Packaging & Containers
 CDI.PA,EU,Christian Dior SE,Consumer Cyclical,Luxury Goods
 CDNS,US,"Cadence Design Systems, Inc.",Technology,Software - Application
+CEC.DE,EU,Ceconomy AG,Consumer Cyclical,Specialty Retail
+CFFN,US,"Capitol Federal Financial, Inc.",Financial Services,Banks - Regional
+CFR,US,"Cullen/Frost Bankers, Inc.",Financial Services,Banks - Regional
+CHD,US,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Products
+CHH,US,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging
+CHRW,US,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics
 CI,US,The Cigna Group,Healthcare,Healthcare Plans
-CIEN,US,Ciena Corporation,Technology,Communication Equipment
-CINF,US,Cincinnati Financial Corporation,Financial Services,Insurance - Property & Casualty
 CL,US,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products
 CLX,US,The Clorox Company,Consumer Defensive,Household & Personal Products
 CMCSA,US,Comcast Corporation,Communication Services,Telecom Services
-CO.PA,EU,"Casino, Guichard-Perrachon S.A.",Consumer Defensive,Grocery Stores
+CME,US,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges
+CMI,US,Cummins Inc.,Industrials,Specialty Industrial Machinery
+CNP,US,"CenterPoint Energy, Inc.",Utilities,Utilities - Regulated Electric
+CNX,US,CNX Resources Corporation,Energy,Oil & Gas E&P
+COLM,US,Columbia Sportswear Company,Consumer Cyclical,Apparel Manufacturing
+COLR.BR,EU,Colruyt Group N.V.,Consumer Defensive,Grocery Stores
 CON.DE,EU,Continental Aktiengesellschaft,Consumer Cyclical,Auto Parts
+COO,US,"The Cooper Companies, Inc.",Healthcare,Medical Instruments & Supplies
 COP,US,ConocoPhillips,Energy,Oil & Gas E&P
+COR,US,"Cencora, Inc.",Healthcare,Medical Distribution
 COST,US,Costco Wholesale Corporation,Consumer Defensive,Discount Stores
 CPB,US,The Campbell's Company,Consumer Defensive,Packaged Foods
+CPRT,US,"Copart, Inc.",Industrials,Specialty Business Services
+CRBN.AS,EU,Corbion N.V.,Basic Materials,Specialty Chemicals
 CRL,US,"Charles River Laboratories International, Inc.",Healthcare,Diagnostics & Research
 CSCO,US,"Cisco Systems, Inc.",Technology,Communication Equipment
+CSX,US,CSX Corporation,Industrials,Railroads
+CTAS,US,Cintas Corporation,Industrials,Specialty Business Services
+CTSH,US,Cognizant Technology Solutions Corporation,Technology,Information Technology Services
 CVS,US,CVS Health Corporation,Healthcare,Healthcare Plans
 CVX,US,Chevron Corporation,Energy,Oil & Gas Integrated
-CYH,US,"Community Health Systems, Inc.",Healthcare,Medical Care Facilities
 D,US,"Dominion Energy, Inc.",Utilities,Utilities - Regulated Electric
-DD,US,"DuPont de Nemours, Inc.",Basic Materials,Specialty Chemicals
+DCI,US,"Donaldson Company, Inc.",Industrials,Specialty Industrial Machinery
+DDS,US,"Dillard's, Inc.",Consumer Cyclical,Department Stores
 DE,US,Deere & Company,Industrials,Farm & Heavy Construction Machinery
 DEC.PA,EU,JCDecaux SE,Communication Services,Advertising Agencies
+DG.PA,EU,Vinci SA,Industrials,Engineering & Construction
 DGX,US,Quest Diagnostics Incorporated,Healthcare,Diagnostics & Research
 DHI,US,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction
 DHL.DE,EU,DHL AG,Industrials,Integrated Freight & Logistics
 DHR,US,Danaher Corporation,Healthcare,Diagnostics & Research
 DIS,US,The Walt Disney Company,Communication Services,Entertainment
+DLTR,US,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores
+DOC,US,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities
 DOV,US,Dover Corporation,Industrials,Specialty Industrial Machinery
 DOX,US,Amdocs Limited,Technology,Software - Infrastructure
 DRI,US,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants
+DSY.PA,EU,Dassault Systèmes SE,Technology,Software - Application
 DTE,US,DTE Energy Company,Utilities,Utilities - Regulated Electric
 DTE.DE,EU,Deutsche Telekom AG,Communication Services,Telecom Services
 DUK,US,Duke Energy Corporation,Utilities,Utilities - Regulated Electric
 DVA,US,DaVita Inc.,Healthcare,Medical Care Facilities
 DVN,US,Devon Energy Corporation,Energy,Oil & Gas E&P
 DXC,US,DXC Technology Company,Technology,Information Technology Services
+EAT,US,"Brinker International, Inc.",Consumer Cyclical,Restaurants
 EBAY,US,eBay Inc.,Consumer Cyclical,Internet Retail
 EBK.DE,EU,EnBW Energie Baden-Württemberg AG,Utilities,Utilities - Diversified
 ECL,US,Ecolab Inc.,Basic Materials,Specialty Chemicals
-ED,US,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric
-EDP.LS,EU,"EDP, S.A.",Utilities,Utilities - Diversified
 EFX,US,Equifax Inc.,Industrials,Consulting Services
-EHC,US,Encompass Health Corporation,Healthcare,Medical Care Facilities
 EL,US,The Estée Lauder Companies Inc.,Consumer Defensive,Household & Personal Products
 EL.PA,EU,EssilorLuxottica Société anonyme,Healthcare,Medical Instruments & Supplies
 ELE.MC,EU,"Endesa, S.A.",Utilities,Utilities - Regulated Electric
+ELISA.HE,EU,Elisa Oyj,Communication Services,Telecom Services
 ELV,US,"Elevance Health, Inc.",Healthcare,Healthcare Plans
+EMN,US,Eastman Chemical Company,Basic Materials,Specialty Chemicals
 EMR,US,Emerson Electric Co.,Industrials,Specialty Industrial Machinery
 EN.PA,EU,Bouygues SA,Industrials,Engineering & Construction
 ENEL.MI,EU,Enel SpA,Utilities,Utilities - Diversified
+ENG.MC,EU,"Enagás, S.A.",Utilities,Utilities - Regulated Gas
+ENI.MI,EU,Eni S.p.A.,Energy,Oil & Gas Integrated
 EOAN.DE,EU,E.ON SE,Utilities,Utilities - Diversified
+EOG,US,"EOG Resources, Inc.",Energy,Oil & Gas E&P
 EPC,US,Edgewell Personal Care Company,Consumer Defensive,Household & Personal Products
+EPD,US,Enterprise Products Partners L.P.,Energy,Oil & Gas Midstream
+ERA.PA,EU,ERAMET S.A.,Basic Materials,Other Industrial Metals & Mining
+ERIE,US,Erie Indemnity Company,Financial Services,Insurance Brokers
+ES,US,Eversource Energy,Utilities,Utilities - Regulated Electric
 ESINQ,US,"ITT Educational Services, Inc.",Consumer Defensive,Education & Training Services
 ETR,US,Entergy Corporation,Utilities,Utilities - Regulated Electric
+EW,US,Edwards Lifesciences Corporation,Healthcare,Medical Devices
 EXC,US,Exelon Corporation,Utilities,Utilities - Regulated Electric
 EXPD,US,"Expeditors International of Washington, Inc.",Industrials,Integrated Freight & Logistics
 F,US,Ford Motor Company,Consumer Cyclical,Auto Manufacturers
+FAE.MC,EU,"Faes Farma, S.A.",Healthcare,Drug Manufacturers - Specialty & Generic
+FAST,US,Fastenal Company,Industrials,Industrial Distribution
 FBP,US,First BanCorp.,Financial Services,Banks - Regional
 FCC.MC,EU,"Fomento de Construcciones y Contratas, S.A.",Industrials,Waste Management
 FCX,US,Freeport-McMoRan Inc.,Basic Materials,Copper
 FDX,US,FedEx Corporation,Industrials,Integrated Freight & Logistics
 FE,US,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric
-FER.MC,EU,Ferrovial N.V.,Industrials,Engineering & Construction
+FGR.PA,EU,Eiffage SA,Industrials,Engineering & Construction
+FHI,US,"Federated Hermes, Inc.",Financial Services,Asset Management
 FHN,US,First Horizon Corporation,Financial Services,Banks - Regional
 FICO,US,Fair Isaac Corporation,Technology,Software - Application
+FISV,US,"Fiserv, Inc.",,
 FLEX,US,Flex Ltd.,Technology,Electronic Components
-FLG,US,"Flagstar Bank, National Association",Financial Services,Banks - Regional
-FNMA,US,Federal National Mortgage Association,Financial Services,Mortgage Finance
+FLR,US,Fluor Corporation,Industrials,Engineering & Construction
+FME.DE,EU,Fresenius Medical Care AG,Healthcare,Medical Care Facilities
 FORTUM.HE,EU,Fortum Oyj,Utilities,Utilities - Renewable
+FR.PA,EU,Valeo SE,Consumer Cyclical,Auto Parts
 FRA.DE,EU,Fraport AG,Industrials,Airports & Air Services
+FRE.DE,EU,Fresenius SE & Co. KGaA,Healthcare,Medical Care Facilities
+FRT,US,Federal Realty Investment Trust,Real Estate,REIT - Retail
+FRVIA.PA,EU,Forvia SE,Consumer Cyclical,Auto Parts
+G1A.DE,EU,GEA Group Aktiengesellschaft,Industrials,Specialty Industrial Machinery
 GAP,US,"The Gap, Inc.",Consumer Cyclical,Apparel Retail
 GD,US,General Dynamics Corporation,Industrials,Aerospace & Defense
 GE,US,GE Aerospace,Industrials,Aerospace & Defense
 GEN,US,Gen Digital Inc.,Technology,Software - Infrastructure
+GGG,US,Graco Inc.,Industrials,Specialty Industrial Machinery
 GILD,US,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General
 GIS,US,"General Mills, Inc.",Consumer Defensive,Packaged Foods
 GL,US,Globe Life Inc.,Financial Services,Insurance - Life
 GLW,US,Corning Incorporated,Technology,Electronic Components
-GNW,US,"Genworth Financial, Inc.",Financial Services,Insurance - Life
+GNTX,US,Gentex Corporation,Consumer Cyclical,Auto Parts
 GPC,US,Genuine Parts Company,Consumer Cyclical,Auto Parts
+GPN,US,Global Payments Inc.,Industrials,Specialty Business Services
 GR,US,1040989,,
 GS,US,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets
 GT,US,The Goodyear Tire & Rubber Company,Consumer Cyclical,Auto Parts
 GWW,US,"W.W. Grainger, Inc.",Industrials,Industrial Distribution
 HAL,US,Halliburton Company,Energy,Oil & Gas Equipment & Services
+HAS,US,"Hasbro, Inc.",Consumer Cyclical,Leisure
 HD,US,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail
-HEI.DE,EU,Heidelberg Materials AG,Basic Materials,Building Materials
+HDD.DE,EU,Heidelberger Druckmaschinen Aktiengesellschaft,Industrials,Specialty Industrial Machinery
+HE,US,"Hawaiian Electric Industries, Inc.",Utilities,Utilities - Regulated Electric
 HEIA.AS,EU,Heineken N.V.,Consumer Defensive,Beverages - Brewers
 HEIO.AS,EU,Heineken Holding N.V.,Consumer Defensive,Beverages - Brewers
 HHS,US,"Harte Hanks, Inc.",Industrials,Conglomerates
 HIG,US,"The Hartford Insurance Group, Inc.",Financial Services,Insurance - Diversified
+HNI,US,HNI Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 HO.PA,EU,Thales S.A.,Industrials,Aerospace & Defense
 HOG,US,"Harley-Davidson, Inc.",Consumer Cyclical,Recreational Vehicles
 HON,US,Honeywell International Inc.,Industrials,Conglomerates
+HOT.DE,EU,HOCHTIEF Aktiengesellschaft,Industrials,Engineering & Construction
 HOV,US,"Hovnanian Enterprises, Inc.",Consumer Cyclical,Residential Construction
-HPQ,US,HP Inc.,Technology,Computer Hardware
+HRB,US,"H&R Block, Inc.",Consumer Cyclical,Personal Services
+HRL,US,Hormel Foods Corporation,Consumer Defensive,Packaged Foods
+HSIC,US,"Henry Schein, Inc.",Healthcare,Medical Distribution
 HST,US,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel
 HSY,US,The Hershey Company,Consumer Defensive,Confectioners
 HTO.AT,EU,Hellenic Telecommunications Organization S.A.,Communication Services,Telecom Services
+HUBB,US,Hubbell Incorporated,Industrials,Electrical Equipment & Parts
 HUM,US,Humana Inc.,Healthcare,Healthcare Plans
 IBE.MC,EU,"Iberdrola, S.A.",Utilities,Utilities - Diversified
 IBM,US,International Business Machines Corporation,Technology,Information Technology Services
+IDR.MC,EU,"Indra Sistemas, S.A.",Technology,Information Technology Services
 IFF,US,International Flavors & Fragrances Inc.,Basic Materials,Specialty Chemicals
 IFX.DE,EU,Infineon Technologies AG,Technology,Semiconductors
 INTC,US,Intel Corporation,Technology,Semiconductors
 INTU,US,Intuit Inc.,Technology,Software - Application
 IP,US,International Paper Company,Consumer Cyclical,Packaging & Containers
+IRM,US,Iron Mountain Incorporated,Real Estate,REIT - Specialty
 ITW,US,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery
+ITX.MC,EU,"Industria de Diseño Textil, S.A.",Consumer Cyclical,Apparel Retail
+J,US,Jacobs Solutions Inc.,Industrials,Engineering & Construction
+JBHT,US,"J.B. Hunt Transport Services, Inc.",Industrials,Integrated Freight & Logistics
 JBL,US,Jabil Inc.,Technology,Electronic Components
+JBLU,US,JetBlue Airways Corporation,Industrials,Airlines
+JEF,US,Jefferies Financial Group Inc.,Financial Services,Capital Markets
 JNJ,US,Johnson & Johnson,Healthcare,Drug Manufacturers - General
 JOE,US,The St. Joe Company,Real Estate,Real Estate - Diversified
 JPM,US,JPMorgan Chase & Co.,Financial Services,Banks - Diversified
+KBH,US,KB Home,Consumer Cyclical,Residential Construction
+KEGX,US,"Key Energy Services, Inc.",Energy,Oil & Gas Equipment & Services
 KER.PA,EU,Kering SA,Consumer Cyclical,Luxury Goods
+KIM,US,Kimco Realty Corporation,Real Estate,REIT - Retail
+KLAC,US,KLA Corporation,Technology,Semiconductor Equipment & Materials
 KMB,US,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products
+KMX,US,"CarMax, Inc.",Consumer Cyclical,Auto & Truck Dealerships
 KO,US,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic
 KPN.AS,EU,Koninklijke KPN N.V.,Communication Services,Telecom Services
 KR,US,The Kroger Co.,Consumer Defensive,Grocery Stores
+KRO,US,"Kronos Worldwide, Inc.",Basic Materials,Specialty Chemicals
 KRZ.IR,EU,Kerry Group plc,Consumer Defensive,Packaged Foods
 KSS,US,Kohl's Corporation,Consumer Cyclical,Department Stores
 LAMR,US,Lamar Advertising Company,Real Estate,REIT - Specialty
+LEC.F,EU,Lechwerke AG,Utilities,Utilities - Diversified
 LEE,US,"Lee Enterprises, Incorporated",Communication Services,Publishing
 LEN,US,Lennar Corporation,Consumer Cyclical,Residential Construction
+LEU,US,Centrus Energy Corp.,Energy,Uranium
 LH,US,Labcorp Holdings Inc.,Healthcare,Diagnostics & Research
+LHA.DE,EU,Deutsche Lufthansa AG,Industrials,Airlines
+LHX,US,"L3Harris Technologies, Inc.",Industrials,Aerospace & Defense
 LLY,US,Eli Lilly and Company,Healthcare,Drug Manufacturers - General
 LMT,US,Lockheed Martin Corporation,Industrials,Aerospace & Defense
-LNWO,US,"Light & Wonder, Inc.",Consumer Cyclical,Gambling
-LOCAL.PA,EU,Solocal Group S.A.,Communication Services,Advertising Agencies
+LNT,US,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric
 LOW,US,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail
 LPX,US,Louisiana-Pacific Corporation,Industrials,Building Products & Equipment
+LRCX,US,Lam Research Corporation,Technology,Semiconductor Equipment & Materials
+LSTR,US,"Landstar System, Inc.",Industrials,Integrated Freight & Logistics
+LUMN,US,"Lumen Technologies, Inc.",Communication Services,Telecom Services
 LUV,US,Southwest Airlines Co.,Industrials,Airlines
-LVS,US,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos
 M,US,"Macy's, Inc.",Consumer Cyclical,Department Stores
+MAC,US,The Macerich Company,Real Estate,REIT - Retail
 MAN,US,ManpowerGroup Inc.,Industrials,Staffing & Employment Services
 MAR,US,"Marriott International, Inc.",Consumer Cyclical,Lodging
 MAS,US,Masco Corporation,Industrials,Building Products & Equipment
 MAT,US,"Mattel, Inc.",Consumer Cyclical,Leisure
+MBG.DE,EU,Mercedes-Benz Group AG,Consumer Cyclical,Auto Manufacturers
 MBI,US,MBIA Inc.,Financial Services,Insurance - Specialty
 MC.PA,EU,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",Consumer Cyclical,Luxury Goods
 MCD,US,McDonald's Corporation,Consumer Cyclical,Restaurants
+MCHP,US,Microchip Technology Incorporated,Technology,Semiconductors
 MCK,US,McKesson Corporation,Healthcare,Medical Distribution
 MCO,US,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges
+MCY,US,Mercury General Corporation,Financial Services,Insurance - Property & Casualty
 MDLZ,US,"Mondelez International, Inc.",Consumer Defensive,Confectioners
 MF.PA,EU,Wendel,Financial Services,Asset Management
 MFEB.MI,EU,MFE-Mediaforeurope N.V.,Communication Services,Broadcasting
 MGM,US,MGM Resorts International,Consumer Cyclical,Resorts & Casinos
 MHK,US,"Mohawk Industries, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-MKL,US,Markel Group Inc.,Financial Services,Insurance - Property & Casualty
+MKC,US,"McCormick & Company, Incorporated",Consumer Defensive,Packaged Foods
+ML.PA,EU,Compagnie Générale des Établissements Michelin Société en commandite par actions,,
+MLM,US,"Martin Marietta Materials, Inc.",Basic Materials,Building Materials
 MMB.PA,EU,Lagardere SA,Consumer Cyclical,Specialty Retail
+MMK.VI,EU,Mayr-Melnhof Karton AG,Consumer Cyclical,Packaging & Containers
 MMM,US,3M Company,Industrials,Conglomerates
+MMT.PA,EU,Métropole Télévision S.A.,Communication Services,Broadcasting
+MN.MI,EU,Arnoldo Mondadori Editore S.p.A.,Communication Services,Publishing
+MNV6.F,EU,Mainova AG,Utilities,Utilities - Regulated Electric
 MO,US,"Altria Group, Inc.",Consumer Defensive,Tobacco
-MOS,US,The Mosaic Company,Basic Materials,Agricultural Inputs
 MRK,US,"Merck & Co., Inc.",Healthcare,Drug Manufacturers - General
 MRSH,US,"Marsh & McLennan Companies, Inc.",Financial Services,Insurance Brokers
 MRVL,US,"Marvell Technology, Inc.",Technology,Semiconductors
 MS,US,Morgan Stanley,Financial Services,Capital Markets
 MSFT,US,Microsoft Corporation,Technology,Software - Infrastructure
 MSI,US,"Motorola Solutions, Inc.",Technology,Communication Equipment
-MTB,US,M&T Bank Corporation,Financial Services,Banks - Regional
+MSM,US,"MSC Industrial Direct Co., Inc.",Industrials,Industrial Distribution
 MTCH,US,"Match Group, Inc.",Communication Services,Internet Content & Information
 MTG,US,MGIC Investment Corporation,Financial Services,Insurance - Specialty
 MU,US,"Micron Technology, Inc.",Technology,Semiconductors
+MUR,US,Murphy Oil Corporation,Energy,Oil & Gas E&P
+NEE,US,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric
 NEM,US,Newmont Corporation,Basic Materials,Gold
+NFG,US,National Fuel Gas Company,Energy,Oil & Gas Integrated
+NI,US,NiSource Inc.,Utilities,Utilities - Regulated Gas
 NK.PA,EU,Imerys S.A.,Basic Materials,Specialty Chemicals
 NKE,US,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories
-NKTR,US,Nektar Therapeutics,Healthcare,Biotechnology
 NOC,US,Northrop Grumman Corporation,Industrials,Aerospace & Defense
 NOKIA.HE,EU,Nokia Oyj,Technology,Communication Equipment
+NOS.LS,EU,"NOS, S.G.P.S., S.A.",Communication Services,Telecom Services
+NOV,US,NOV Inc.,Energy,Oil & Gas Equipment & Services
+NRG,US,"NRG Energy, Inc.",Utilities,Utilities - Independent Power Producers
 NSC,US,Norfolk Southern Corporation,Industrials,Railroads
 NTAP,US,"NetApp, Inc.",Technology,Software - Infrastructure
 NTGY.MC,EU,"Naturgy Energy Group, S.A.",Utilities,Utilities - Regulated Gas
 NTRS,US,Northern Trust Corporation,Financial Services,Asset Management
 NUE,US,Nucor Corporation,Basic Materials,Steel
+NVDA,US,NVIDIA Corporation,Technology,Semiconductors
 NVR,US,"NVR, Inc.",Consumer Cyclical,Residential Construction
 NWL,US,Newell Brands Inc.,Consumer Defensive,Household & Personal Products
 NYT,US,The New York Times Company,Communication Services,Publishing
 OBEL.BR,EU,Orange Belgium S.A.,Communication Services,Telecom Services
+OGE,US,OGE Energy Corp.,Utilities,Utilities - Regulated Electric
 OI,US,"O-I Glass, Inc.",Consumer Cyclical,Packaging & Containers
+OKE,US,"ONEOK, Inc.",Energy,Oil & Gas Midstream
 OMC,US,Omnicom Group Inc.,Communication Services,Advertising Agencies
+OMV.VI,EU,OMV Aktiengesellschaft,Energy,Oil & Gas Integrated
 OR.PA,EU,L'Oréal S.A.,Consumer Defensive,Household & Personal Products
+ORA.PA,EU,Orange S.A.,Communication Services,Telecom Services
 ORCL,US,Oracle Corporation,Technology,Software - Infrastructure
-OUT1V.HE,EU,Outokumpu Oyj,Basic Materials,Steel
+ORLY,US,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts
+OSK,US,Oshkosh Corporation,Industrials,Farm & Heavy Construction Machinery
 OVV,US,Ovintiv Inc.,Energy,Oil & Gas E&P
 OXY,US,Occidental Petroleum Corporation,Energy,Oil & Gas E&P
+PAA,US,"Plains All American Pipeline, L.P.",Energy,Oil & Gas Midstream
 PAYX,US,"Paychex, Inc.",Technology,Software - Application
 PBI,US,Pitney Bowes Inc.,Industrials,Integrated Freight & Logistics
+PCAR,US,PACCAR Inc,Industrials,Farm & Heavy Construction Machinery
 PCG,US,PG&E Corporation,Utilities,Utilities - Regulated Electric
 PEG,US,Public Service Enterprise Group Incorporated,Utilities,Utilities - Regulated Electric
 PEP,US,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic
@@ -259,110 +371,152 @@ PGR,US,The Progressive Corporation,Financial Services,Insurance - Property & Cas
 PH,US,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery
 PHIA.AS,EU,Koninklijke Philips N.V.,Healthcare,Medical Devices
 PHM,US,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction
-PHM.MC,EU,"Pharma Mar, S.A.",Healthcare,Biotechnology
 PHR.LS,EU,"Pharol, S.A.",Financial Services,Asset Management
+PII,US,Polaris Inc.,Consumer Cyclical,Recreational Vehicles
+PKG,US,Packaging Corporation of America,Consumer Cyclical,Packaging & Containers
 PLD,US,"Prologis, Inc.",Real Estate,REIT - Industrial
 PNL.AS,EU,PostNL N.V.,Industrials,Integrated Freight & Logistics
 PPC.AT,EU,Public Power Corporation S.A.,Utilities,Utilities - Renewable
 PPG,US,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals
+PPL,US,PPL Corporation,Utilities,Utilities - Regulated Electric
 PRDO,US,Perdoceo Education Corporation,Consumer Defensive,Education & Training Services
-PROX.BR,EU,Proximus PLC,Communication Services,Telecom Services
 PRS.MC,EU,"Promotora de Informaciones, S.A.",Communication Services,Publishing
+PRU,US,"Prudential Financial, Inc.",Financial Services,Insurance - Life
 PSA,US,Public Storage,Real Estate,REIT - Industrial
-PTC,US,PTC Inc.,Technology,Software - Application
 PTEN,US,"Patterson-UTI Energy, Inc.",Energy,Oil & Gas Drilling
 PUB.PA,EU,Publicis Groupe S.A.,Communication Services,Advertising Agencies
+PUM.DE,EU,PUMA SE,Consumer Cyclical,Footwear & Accessories
 QCOM,US,QUALCOMM Incorporated,Technology,Semiconductors
-RBBN,US,Ribbon Communications Inc.,Technology,Software - Application
+QDT.PA,EU,Quadient S.A.,Technology,Software - Application
+R,US,"Ryder System, Inc.",Industrials,Rental & Leasing Services
+RAND.AS,EU,Randstad N.V.,Industrials,Staffing & Employment Services
 RCL,US,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services
 RCS.MI,EU,RCS MediaGroup S.p.A.,Communication Services,Publishing
 RDN,US,Radian Group Inc.,Financial Services,Insurance - Specialty
-RGS,US,Regis Corporation,Consumer Cyclical,Personal Services
+RED.MC,EU,"Redeia Corporación, S.A.",Utilities,Utilities - Regulated Electric
+REG,US,Regency Centers Corporation,Real Estate,REIT - Retail
 RHI,US,Robert Half Inc.,Industrials,Staffing & Employment Services
+RI.PA,EU,Pernod Ricard SA,Consumer Defensive,Beverages - Wineries & Distilleries
+RJF,US,"Raymond James Financial, Inc.",Financial Services,Asset Management
 RL,US,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing
+RMS.PA,EU,Hermès International Société en commandite par actions,Consumer Cyclical,Luxury Goods
 RNO.PA,EU,Renault SA,Consumer Cyclical,Auto Manufacturers
 ROK,US,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery
+ROP,US,"Roper Technologies, Inc.",Technology,Software - Application
+ROST,US,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail
+RPM,US,RPM International Inc.,Basic Materials,Specialty Chemicals
 RSG,US,"Republic Services, Inc.",Industrials,Waste Management
 RTX,US,RTX Corporation,Industrials,Aerospace & Defense
 RVTY,US,"Revvity, Inc.",Healthcare,Diagnostics & Research
 RWE.DE,EU,RWE Aktiengesellschaft,Utilities,Utilities - Diversified
 RYA.IR,EU,Ryanair Holdings plc,Industrials,Airlines
 SAF.PA,EU,Safran SA,Industrials,Aerospace & Defense
+SAN.PA,EU,Sanofi,Healthcare,Drug Manufacturers - General
 SANM,US,Sanmina Corporation,Technology,Electronic Components
+SANOMA.HE,EU,Sanoma Oyj,Consumer Defensive,Education & Training Services
 SAP.DE,EU,SAP SE,Technology,Software - Application
+SBMO.AS,EU,SBM Offshore N.V.,Energy,Oil & Gas Equipment & Services
 SBUX,US,Starbucks Corporation,Consumer Cyclical,Restaurants
+SCCO,US,Southern Copper Corporation,Basic Materials,Copper
 SCHW,US,The Charles Schwab Corporation,Financial Services,Capital Markets
+SCI,US,Service Corporation International,Consumer Cyclical,Personal Services
 SCYR.MC,EU,"Sacyr, S.A.",Industrials,Engineering & Construction
+SDF.DE,EU,K+S Aktiengesellschaft,Basic Materials,Agricultural Inputs
+SEIC,US,SEI Investments Company,Financial Services,Asset Management
+SHW,US,The Sherwin-Williams Company,Basic Materials,Specialty Chemicals
 SIE.DE,EU,Siemens Aktiengesellschaft,Industrials,Specialty Industrial Machinery
 SIRI,US,Sirius XM Holdings Inc.,Communication Services,Entertainment
+SJM,US,The J. M. Smucker Company,Consumer Defensive,Packaged Foods
 SLB,US,SLB N.V.,Energy,Oil & Gas Equipment & Services
+SMG,US,The Scotts Miracle-Gro Company,Basic Materials,Agricultural Inputs
 SNPS,US,"Synopsys, Inc.",Technology,Software - Infrastructure
 SO,US,The Southern Company,Utilities,Utilities - Regulated Electric
+SON,US,Sonoco Products Company,Consumer Cyclical,Packaging & Containers
+SON.LS,EU,"Sonae, SGPS, S.A.",Consumer Defensive,Grocery Stores
 SPG,US,"Simon Property Group, Inc.",Real Estate,REIT - Retail
 SPGI,US,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges
 SPM.MI,EU,Saipem SpA,Energy,Oil & Gas Equipment & Services
+SRE,US,Sempra,Utilities,Utilities - Diversified
 SRG.MI,EU,Snam S.p.A.,Utilities,Utilities - Regulated Gas
 STMPA.PA,EU,STMicroelectronics N.V.,Technology,Semiconductors
 STT,US,State Street Corporation,Financial Services,Asset Management
 STZ,US,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers
 SU.PA,EU,Schneider Electric S.E.,Industrials,Specialty Industrial Machinery
-SVC,US,Service Properties Trust,Real Estate,REIT - Hotel & Motel
+SW.PA,EU,Sodexo S.A.,Industrials,Specialty Business Services
 SWK,US,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories
 SYK,US,Stryker Corporation,Healthcare,Medical Devices
 SYY,US,Sysco Corporation,Consumer Defensive,Food Distribution
-T,US,AT&T Inc.,Communication Services,Telecom Services
+SZU.DE,EU,Südzucker AG,Consumer Defensive,Packaged Foods
+TAP,US,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers
 TDW,US,Tidewater Inc.,Energy,Oil & Gas Equipment & Services
 TEF.MC,EU,"Telefónica, S.A.",Communication Services,Telecom Services
 TEN.MI,EU,Tenaris S.A.,Energy,Oil & Gas Equipment & Services
 TER,US,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials
+TEX,US,Terex Corporation,Industrials,Farm & Heavy Construction Machinery
 TFI.PA,EU,TF1 SA,Communication Services,Broadcasting
 TGT,US,Target Corporation,Consumer Defensive,Discount Stores
 THC,US,Tenet Healthcare Corporation,Healthcare,Medical Care Facilities
-TIT.MI,EU,Telecom Italia S.p.A.,Communication Services,Telecom Services
+TIETO.HE,EU,Tieto Oyj,Technology,Information Technology Services
 TJX,US,"The TJX Companies, Inc.",Consumer Cyclical,Apparel Retail
 TKA.DE,EU,thyssenkrupp AG,Industrials,Conglomerates
 TKA.VI,EU,Telekom Austria AG,Communication Services,Telecom Services
 TMO,US,Thermo Fisher Scientific Inc.,Healthcare,Diagnostics & Research
 TOL,US,"Toll Brothers, Inc.",Consumer Cyclical,Residential Construction
 TPR,US,"Tapestry, Inc.",Consumer Cyclical,Luxury Goods
+TR,US,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners
 TROW,US,"T. Rowe Price Group, Inc.",Financial Services,Asset Management
 TRV,US,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty
 TSL.MI,EU,Tessellis S.p.A.,Communication Services,Telecom Services
 TSN,US,"Tyson Foods, Inc.",Consumer Defensive,Farm Products
+TTC,US,The Toro Company,Industrials,Tools & Accessories
 TTE.PA,EU,TotalEnergies SE,Energy,Oil & Gas Integrated
 TUI1.DE,EU,TUI AG,Consumer Cyclical,Travel Services
 TXN,US,Texas Instruments Incorporated,Technology,Semiconductors
 TXT,US,Textron Inc.,Industrials,Aerospace & Defense
 UCB.BR,EU,UCB SA,Healthcare,Biotechnology
+UDR,US,"UDR, Inc.",Real Estate,REIT - Residential
+UHS,US,"Universal Health Services, Inc.",Healthcare,Medical Care Facilities
 UIS,US,Unisys Corporation,Technology,Information Technology Services
+UMI.BR,EU,Umicore SA,Industrials,Waste Management
 UNH,US,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans
-UNM,US,Unum Group,Financial Services,Insurance - Life
 UNP,US,Union Pacific Corporation,Industrials,Railroads
-UONEK,US,"Urban One, Inc.",Communication Services,Broadcasting
+UPBD,US,"Upbound Group, Inc.",Technology,Software - Application
 UPS,US,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics
+URBN,US,"Urban Outfitters, Inc.",Consumer Cyclical,Apparel Retail
 USB,US,U.S. Bancorp,Financial Services,Banks - Regional
 VANTI.PA,EU,Vantiva S.A.,Communication Services,Entertainment
+VER.VI,EU,VERBUND AG,Utilities,Utilities - Renewable
+VFC,US,V.F. Corporation,Consumer Cyclical,Apparel Manufacturing
 VIAV,US,Viavi Solutions Inc.,Technology,Communication Equipment
 VIE.PA,EU,Veolia Environnement SA,Industrials,Waste Management
 VLO,US,Valero Energy Corporation,Energy,Oil & Gas Refining & Marketing
+VLY,US,Valley National Bancorp,Financial Services,Banks - Regional
 VMC,US,Vulcan Materials Company,Basic Materials,Building Materials
 VNO,US,Vornado Realty Trust,Real Estate,REIT - Office
+VOE.VI,EU,Voestalpine AG,Basic Materials,Steel
+VOW3.DE,EU,Volkswagen AG,Consumer Cyclical,Auto Manufacturers
 VRSN,US,"VeriSign, Inc.",Technology,Software - Infrastructure
+VTR,US,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities
 VTRS,US,Viatris Inc.,Healthcare,Drug Manufacturers - Specialty & Generic
+VYX,US,NCR Voyix Corporation,Technology,Information Technology Services
 VZ,US,Verizon Communications Inc.,Communication Services,Telecom Services
 WAT,US,Waters Corporation,Healthcare,Diagnostics & Research
+WEC,US,"WEC Energy Group, Inc.",Utilities,Utilities - Regulated Electric
 WFC,US,Wells Fargo & Company,Financial Services,Banks - Diversified
 WHR,US,Whirlpool Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-WIE.VI,EU,Wienerberger AG,Basic Materials,Building Materials
 WKL.AS,EU,Wolters Kluwer N.V.,Industrials,Specialty Business Services
+WLY,US,"John Wiley & Sons, Inc.",Communication Services,Publishing
 WM,US,"Waste Management, Inc.",Industrials,Waste Management
 WMB,US,"The Williams Companies, Inc.",Energy,Oil & Gas Midstream
 WMT,US,Walmart Inc.,Consumer Defensive,Discount Stores
+WRB,US,W. R. Berkley Corporation,Financial Services,Insurance - Property & Casualty
+WSM,US,"Williams-Sonoma, Inc.",Consumer Cyclical,Specialty Retail
+WTRG,US,"Essential Utilities, Inc.",Utilities,Utilities - Regulated Water
 WY,US,Weyerhaeuser Company,Real Estate,REIT - Specialty
 WYNN,US,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos
 XEL,US,Xcel Energy Inc.,Utilities,Utilities - Regulated Electric
 XOM,US,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated
-XRX,US,Xerox Holdings Corporation,Industrials,Business Equipment & Supplies
+XRAY,US,DENTSPLY SIRONA Inc.,Healthcare,Medical Instruments & Supplies
 YUM,US,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants
 ZBH,US,"Zimmer Biomet Holdings, Inc.",Healthcare,Medical Devices
 ZBRA,US,Zebra Technologies Corporation,Technology,Communication Equipment

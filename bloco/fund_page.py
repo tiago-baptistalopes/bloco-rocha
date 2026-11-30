@@ -32,7 +32,7 @@ def bars(values, fund_label):
         y=alt.Y('return:Q', title=None, axis=alt.Axis(format='%')),
         color=alt.Color('series:N', scale=alt.Scale(domain=[fund_label, 'S&P 500 total return'], range=['#000000', GOLD])),
         tooltip=[alt.Tooltip('index:N', title='Period'), alt.Tooltip('series:N', title=' '), alt.Tooltip('return:Q', format='.2%')])
-    st.altair_chart(chart_style(chart), use_container_width=True)
+    st.altair_chart(chart_style(chart), width='stretch')
     head = ''.join(f'<th class="num">{c}</th>' for c in values.index.astype(str))
     rows = ''.join(f'<tr><td>{name}</td>' + ''.join(f'<td class="num">{pct(v)}</td>' for v in values[name]) + '</tr>'
                    for name in values.columns)
@@ -80,9 +80,9 @@ def render(fund):
     menu, body = st.columns([1, 3])
     with menu, st.container(key='perfmenu'):
         view = st.radio('View', ['Performance', 'Hypothetical growth of €10,000', 'Historical NAV'], label_visibility='collapsed')
-    label = f'{info["name"]} (before fees)'
-    years = (level.index - level.index[0]).days / 365.25
-    before_fees = level / (1 - fee['management fee']) ** years
+    label = f'{info["name"]}, class {cls}'
+    # Value of €1 invested at launch and redeemed on each date: entry fee, management fee, transaction costs and exit fee
+    redeemed = (1 - fee['entry fee']) * level * (1 - fee['exit fee'])
     with body:
         if view == 'Performance':
             tabs = st.tabs(['Calendar year', 'Annual', 'Average annual', 'Cumulative'])
@@ -93,19 +93,37 @@ def render(fund):
             makers = [D.calendar_years, D.annual_periods, D.average_annual, D.cumulative]
             for tab, text, make in zip(tabs, texts, makers):
                 with tab:
-                    st.html(f'<p class="br-p"><b>This chart shows {text}, against the S&amp;P 500 total return. Returns are before '
-                            f'all fees (entry, management and exit) and after transaction costs.</b></p>')
-                    bars(pd.DataFrame({label: make(before_fees), 'S&P 500 total return': make(bench)}), label)
+                    st.html(f'<p class="br-p"><b>This chart shows {text}, against the S&amp;P 500 total return. Fund returns are '
+                            f'after the class {cls} management fee ({pct(fee["management fee"], 3)} a year) and transaction costs, '
+                            f'before entry and exit fees, which the hypothetical growth of €10,000 includes.</b></p>')
+                    bars(pd.DataFrame({label: make(level), 'S&P 500 total return': make(bench)}), label)
         elif view == 'Hypothetical growth of €10,000':
-            growth = pd.DataFrame({label: before_fees * 10_000, 'S&P 500 total return': bench * 10_000}).resample('W').last()
+            growth = pd.DataFrame({label: redeemed * 10_000, 'S&P 500 total return': bench * 10_000}).resample('W').last()
             df = growth.reset_index(names='date').melt(id_vars='date', var_name='series', value_name='value')
             chart = alt.Chart(df).mark_line(strokeWidth=2).encode(
                 x=alt.X('date:T', title=None, axis=alt.Axis(format='%Y', labelAngle=0, tickCount='year', labelOverlap=True)),
                 y=alt.Y('value:Q', title=None, axis=alt.Axis(format=',.0f')),
                 color=alt.Color('series:N', scale=alt.Scale(domain=[label, 'S&P 500 total return'], range=['#000000', GOLD])),
                 tooltip=[alt.Tooltip('date:T'), alt.Tooltip('series:N', title=' '), alt.Tooltip('value:Q', title='Value (EUR)', format=',.0f')])
-            st.html(f'<p class="br-p"><b>Value of €10,000 invested at launch on {level.index[0]:%b %d, %Y}, before fees and after transaction costs.</b></p>')
-            st.altair_chart(chart_style(chart, 380), use_container_width=True)
+            st.html(f'<p class="br-p"><b>Value of €10,000 invested at launch on {level.index[0]:%b %d, %Y} and redeemed on each date, '
+                    f'after all class {cls} fees (entry, management and exit) and transaction costs, before tax.</b></p>')
+            st.altair_chart(chart_style(chart, 380), width='stretch')
+            hold_end = level.index[0] + pd.DateOffset(years=meta.get('hold_years', 20))
+            rows = {}
+            for k in D.CLASS_LABELS:
+                f_k = classes.loc[k]
+                lv = D.series(nav, fund, k)
+                rows[f'Class {k}'] = [(1 - f_k['entry fee']) * D.value_at(lv, d) * (1 - f_k['exit fee']) * 10_000
+                                      for d in (level.index[0] + pd.DateOffset(years=5), hold_end, level.index[-1])]
+            rows['S&P 500 total return'] = [D.value_at(bench, d) * 10_000
+                                            for d in (level.index[0] + pd.DateOffset(years=5), hold_end, level.index[-1])]
+            cols = ['After 5 years', f'After {meta.get("hold_years", 20)} years', f'To {level.index[-1]:%b %d, %Y}']
+            body = ''.join(f'<tr><td>{"<b>" + n + "</b>" if n == f"Class {cls}" else n}</td>'
+                           + ''.join(f'<td class="num">{eur(v, 0)}</td>' for v in vals) + '</tr>' for n, vals in rows.items())
+            st.html('<p class="br-p"><b>The same €10,000 in each share class</b>: the classes differ only in fees, set so that a '
+                    f'{meta.get("hold_years", 20)}-year holding ends with the same value; shorter holdings favour classes without '
+                    'an entry fee.</p><table class="br-table br-compact"><thead><tr><th></th>'
+                    + ''.join(f'<th class="num">{c}</th>' for c in cols) + f'</tr></thead><tbody>{body}</tbody></table>')
         else:
             m = ps.resample('ME').last()
             if st.toggle('Show as chart', key='nav_chart'):
@@ -115,7 +133,7 @@ def render(fund):
                     y=alt.Y('NAV (EUR):Q', title=None, axis=alt.Axis(format=',.2f')),
                     tooltip=[alt.Tooltip('date:T', title='Month end', format='%b %Y'), alt.Tooltip('NAV (EUR):Q', format=',.2f')])
                 st.html(f'<p class="br-p"><b>Month-end net asset value per {cls} share, in euros.</b></p>')
-                st.altair_chart(chart_style(chart, 380), use_container_width=True)
+                st.altair_chart(chart_style(chart, 380), width='stretch')
             else:
                 m = m.iloc[::-1]
                 st.dataframe(pd.DataFrame({'Month end': m.index.strftime('%b %Y'), 'NAV (EUR)': m.values.round(2),
@@ -131,8 +149,9 @@ market sentiment, and can fall sharply.</p>
 Fund may underperform broad indices for long periods.</p>
 <p><b>Currency hedging risk.</b> Dollar positions are hedged to euros with derivatives. Hedging is imperfect and exposes the Fund to the
 insolvency of derivative counterparties.</p>
-<p><b>Backtest risk.</b> Performance shown is simulated with today's knowledge of which companies survived and with accounting data
-used before its publication date. Real results would likely have been lower.</p></div>""")
+<p><b>Backtest risk.</b> Performance shown is simulated. Accounting data are used only six months after each fiscal year-end, when
+they had been published, but companies that delisted since 2005 and have no prices on Yahoo Finance are left out, so the universe leans
+towards survivors. Real results would likely have been lower.</p></div>""")
 
     anchor('key-facts', 'Key Facts')
     v = D.vev(level)
@@ -173,8 +192,9 @@ used before its publication date. Real results would likely have been lower.</p>
     ]) + '</div>')
 
     anchor('taxes', 'Tax Domicile')
-    st.html(f'<p class="br-p">Choose your country of tax residence to see what a €10,000 investment in {cls} shares would have been '
-            f'worth after {hold_years} years from launch, after fees and capital gains tax on redemption.</p>')
+    st.html(f'<p class="br-p">Choose your country of tax residence to see what a €10,000 investment in class {cls} shares would have been '
+            f'worth after {hold_years} years from launch, after fees and capital gains tax on redemption, against the same €10,000 '
+            f'invested in the S&amp;P 500 total return index and taxed under the same rule.</p>')
     c1, c2 = st.columns([1, 2])
     with c1:
         country = st.selectbox('Tax domicile', sorted(D.TAX), index=sorted(D.TAX).index('Portugal'))
@@ -183,14 +203,21 @@ used before its publication date. Real results would likely have been lower.</p>
     gross_value = invested * (1 - fee['entry fee']) * D.value_at(level, end) * (1 - fee['exit fee'])
     tax = D.tax_due(country, gross_value - invested)
     after = gross_value - tax
+    bench_value = invested * D.value_at(bench, end) / D.value_at(bench, level.index[0])
+    bench_tax = D.tax_due(country, bench_value - invested)
+    bench_after = bench_value - bench_tax
+    rows = [('Value at redemption, before tax', gross_value, bench_value), ('Capital gain', gross_value - invested, bench_value - invested),
+            ('Capital gains tax', tax, bench_tax), ('Value after tax', after, bench_after)]
+    body = ''.join(f'<tr><td>{n}</td><td class="num">{eur(a, 0)}</td><td class="num">{eur(b, 0)}</td></tr>' for n, a, b in rows)
+    body += (f'<tr><td><b>Return after tax, per year</b></td><td class="num"><b>{pct((after / invested) ** (1 / hold_years) - 1)}</b></td>'
+             f'<td class="num"><b>{pct((bench_after / invested) ** (1 / hold_years) - 1)}</b></td></tr>')
     with c2:
-        st.html(kv([
-            ('Value at redemption, after fees', eur(gross_value, 0), f'{level.index[0]:%b %d, %Y} to {end:%b %d, %Y}'),
-            ('Capital gain', eur(gross_value - invested, 0), None),
-            ('Capital gains tax', eur(tax, 0), f'effective rate {pct(tax / max(gross_value - invested, 1e-9), 1)}'),
-            ('Value after tax', eur(after, 0), f'{pct((after / invested) ** (1 / hold_years) - 1)} a year'),
-        ]) + f'<p class="br-note" style="margin-top: 20px">{D.TAX[country]["note"]} Rates as of 2026, applied to the whole gain at redemption. '
-             f'Illustrative only; not tax advice.</p>')
+        st.html(f'<table class="br-table"><thead><tr><th>{level.index[0]:%b %d, %Y} to {end:%b %d, %Y}</th>'
+                f'<th class="num">{info["code"]} class {cls}</th><th class="num">S&amp;P 500 total return</th></tr></thead>'
+                f'<tbody>{body}</tbody></table>'
+                f'<p class="br-note" style="margin-top: 20px">{D.TAX[country]["note"]} Effective rate on the fund gain '
+                f'{pct(tax / max(gross_value - invested, 1e-9), 1)}. Rates as of 2026, applied to the whole gain at redemption; '
+                f'the index is taxed under the same rule for comparison. Illustrative only; not tax advice.</p>')
 
     anchor('holdings', 'Holdings')
     fh = holdings[holdings['fund'] == fund]
@@ -231,8 +258,9 @@ used before its publication date. Real results would likely have been lower.</p>
 products (PRIIPs) sets the method for four hypothetical scenarios of how the product could perform. The figures include all costs of
 the product, including the {cls} entry and exit fees, but may not include costs you pay to an advisor or distributor, and do not take
 your personal tax situation into account. What you get will depend on how the market performs, which is uncertain and cannot be
-predicted. The stress scenario uses stressed volatility from the backtest; the other scenarios use the distribution of its daily
-returns.</p><p>Recommended holding period: <b>{hold_years} years</b></p><p>Example investment: <b>€10,000</b></p></div>""")
+predicted. The figures follow the method of Commission Delegated Regulation (EU) 2017/653 applied to the backtest: the stress scenario
+uses stressed volatility and the other scenarios the distribution of its daily returns. Since 2023, Regulation (EU) 2021/2268 sets the
+unfavourable, moderate and favourable scenarios from historical return windows instead, so these figures are illustrative.</p><p>Recommended holding period: <b>{hold_years} years</b></p><p>Example investment: <b>€10,000</b></p></div>""")
     head = ''.join(f'<th class="num">If you exit after {t} year{"s" if t > 1 else ""}</th>' for t in sc.columns)
     body = ('<tr><td><b>Minimum</b></td><td colspan="' + str(len(sc.columns) + 1) +
             '"><b>⚠ There is no minimum guaranteed return. You could lose some or all of your investment.</b></td></tr>')

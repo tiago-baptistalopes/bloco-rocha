@@ -32,7 +32,7 @@ def bars(values, fund_label):
         y=alt.Y('return:Q', title=None, axis=alt.Axis(format='%')),
         color=alt.Color('series:N', scale=alt.Scale(domain=[fund_label, 'S&P 500 total return'], range=['#000000', GOLD])),
         tooltip=[alt.Tooltip('index:N', title='Period'), alt.Tooltip('series:N', title=' '), alt.Tooltip('return:Q', format='.2%')])
-    st.altair_chart(chart_style(chart), width='stretch')
+    st.altair_chart(chart_style(chart), use_container_width=True)
     head = ''.join(f'<th class="num">{c}</th>' for c in values.index.astype(str))
     rows = ''.join(f'<tr><td>{name}</td>' + ''.join(f'<td class="num">{pct(v)}</td>' for v in values[name]) + '</tr>'
                    for name in values.columns)
@@ -107,7 +107,7 @@ def render(fund):
                 tooltip=[alt.Tooltip('date:T'), alt.Tooltip('series:N', title=' '), alt.Tooltip('value:Q', title='Value (EUR)', format=',.0f')])
             st.html(f'<p class="br-p"><b>Value of €10,000 invested at launch on {level.index[0]:%b %d, %Y} and redeemed on each date, '
                     f'after all class {cls} fees (entry, management and exit) and transaction costs, before tax.</b></p>')
-            st.altair_chart(chart_style(chart, 380), width='stretch')
+            st.altair_chart(chart_style(chart, 380), use_container_width=True)
             hold_end = level.index[0] + pd.DateOffset(years=meta.get('hold_years', 20))
             rows = {}
             for k in D.CLASS_LABELS:
@@ -133,7 +133,7 @@ def render(fund):
                     y=alt.Y('NAV (EUR):Q', title=None, axis=alt.Axis(format=',.2f')),
                     tooltip=[alt.Tooltip('date:T', title='Month end', format='%b %Y'), alt.Tooltip('NAV (EUR):Q', format=',.2f')])
                 st.html(f'<p class="br-p"><b>Month-end net asset value per {cls} share, in euros.</b></p>')
-                st.altair_chart(chart_style(chart, 380), width='stretch')
+                st.altair_chart(chart_style(chart, 380), use_container_width=True)
             else:
                 m = m.iloc[::-1]
                 st.dataframe(pd.DataFrame({'Month end': m.index.strftime('%b %Y'), 'NAV (EUR)': m.values.round(2),

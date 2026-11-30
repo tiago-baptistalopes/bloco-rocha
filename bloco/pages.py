@@ -21,7 +21,7 @@ def products():
     st.html('<table class="br-table"><thead><tr><th>Fund</th><th class="num">1 year</th><th class="num">10 years (annualized)</th>'
             '<th class="num">Since launch (annualized)</th><th class="num">Risk indicator</th></tr></thead>'
             f'<tbody>{rows}</tbody></table><p class="br-note">Class E, net of management fees and transaction costs, '
-            'excluding entry fees, to the latest month end.</p>')
+            'excluding entry fees, to the latest month end. Backtested results.</p>')
     footer()
 
 
@@ -64,6 +64,8 @@ def about():
             'S&amp;P Global Market Intelligence, via Wharton Research Data Services.</p>'
             '<p><b>Company names, sectors and industries:</b> Yahoo Finance.</p>'
             '<p><b>Risk-free rate:</b> 12-month EURIBOR, European Central Bank Data Portal.</p>'
-            '<p><b>Benchmark:</b> S&amp;P 500 Total Return index, S&amp;P Dow Jones Indices, via Yahoo Finance.</p></div>')
+            '<p><b>Currency hedge:</b> 3-month EURIBOR (European Central Bank Data Portal) and 3-month United States Treasury '
+            'bill rate (Yahoo Finance), for the cost of hedging dollar positions into euros.</p>'
+            '<p><b>Benchmark:</b> S&amp;P 500 Total Return index, S&amp;P Dow Jones Indices, via Yahoo Finance, hedged into euros.</p></div>')
     footer()
 

@@ -212,7 +212,7 @@ def page_setup(title, current, sections=None, sample=False):
         run_js(SCROLLSPY)
     if sample:
         st.html('<div class="br-sample"><b>Sample data.</b> These figures come from simulated inputs. '
-                'Run Section 9 of the V4 notebook and commit <code>app_data/</code> to publish the backtest.</div>')
+                'Run Section 9 of the A07 notebook and commit <code>app_data/</code> to publish the backtest.</div>')
 
 
 def anchor(key, title):
@@ -233,7 +233,7 @@ investment rules to historical market data, with the benefit of hindsight, and a
 performance do not predict future returns. The value of an investment and the income from it can fall as well as rise, and investors may
 not get back the amount invested. Nothing on this website is investment, tax or legal advice.</p>
 <p>Data: prices from Yahoo Finance; company fundamentals from Compustat (S&amp;P Global Market Intelligence) via Wharton Research Data
-Services; 12-month EURIBOR from the European Central Bank. S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices; its use here is for
+Services; 3-month and 12-month EURIBOR from the European Central Bank; 3-month Treasury bill rate from Yahoo Finance. S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices; its use here is for
 comparison only.</p>
 </div>
 <div class="br-footer"><div class="br-footer-inner">

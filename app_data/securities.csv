@@ -79,6 +79,7 @@ BSX,US,Boston Scientific Corporation,Healthcare,Medical Devices
 BWA,US,BorgWarner Inc.,Consumer Cyclical,Auto Parts
 BXP,US,"BXP, Inc.",Real Estate,REIT - Office
 BYD,US,Boyd Gaming Corporation,Consumer Cyclical,Resorts & Casinos
+BZU.MI,EU,Buzzi S.p.A.,Basic Materials,Building Materials
 CA.PA,EU,Carrefour SA,Consumer Defensive,Grocery Stores
 CAG,US,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods
 CAH,US,"Cardinal Health, Inc.",Healthcare,Medical Distribution
@@ -98,11 +99,13 @@ CHD,US,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Produ
 CHH,US,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging
 CHRW,US,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics
 CI,US,The Cigna Group,Healthcare,Healthcare Plans
+CINF,US,Cincinnati Financial Corporation,Financial Services,Insurance - Property & Casualty
 CL,US,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products
 CLX,US,The Clorox Company,Consumer Defensive,Household & Personal Products
 CMCSA,US,Comcast Corporation,Communication Services,Telecom Services
 CME,US,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges
 CMI,US,Cummins Inc.,Industrials,Specialty Industrial Machinery
+CNO,US,"CNO Financial Group, Inc.",Financial Services,Insurance - Life
 CNP,US,"CenterPoint Energy, Inc.",Utilities,Utilities - Regulated Electric
 CNX,US,CNX Resources Corporation,Energy,Oil & Gas E&P
 COLM,US,Columbia Sportswear Company,Consumer Cyclical,Apparel Manufacturing
@@ -149,6 +152,7 @@ EAT,US,"Brinker International, Inc.",Consumer Cyclical,Restaurants
 EBAY,US,eBay Inc.,Consumer Cyclical,Internet Retail
 EBK.DE,EU,EnBW Energie Baden-Württemberg AG,Utilities,Utilities - Diversified
 ECL,US,Ecolab Inc.,Basic Materials,Specialty Chemicals
+ED,US,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric
 EFX,US,Equifax Inc.,Industrials,Consulting Services
 EL,US,The Estée Lauder Companies Inc.,Consumer Defensive,Household & Personal Products
 EL.PA,EU,EssilorLuxottica Société anonyme,Healthcare,Medical Instruments & Supplies
@@ -395,6 +399,7 @@ RCS.MI,EU,RCS MediaGroup S.p.A.,Communication Services,Publishing
 RDN,US,Radian Group Inc.,Financial Services,Insurance - Specialty
 RED.MC,EU,"Redeia Corporación, S.A.",Utilities,Utilities - Regulated Electric
 REG,US,Regency Centers Corporation,Real Estate,REIT - Retail
+REP.MC,EU,"Repsol, S.A.",Energy,Oil & Gas Integrated
 RHI,US,Robert Half Inc.,Industrials,Staffing & Employment Services
 RI.PA,EU,Pernod Ricard SA,Consumer Defensive,Beverages - Wineries & Distilleries
 RJF,US,"Raymond James Financial, Inc.",Financial Services,Asset Management
@@ -447,6 +452,7 @@ SWK,US,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories
 SYK,US,Stryker Corporation,Healthcare,Medical Devices
 SYY,US,Sysco Corporation,Consumer Defensive,Food Distribution
 SZU.DE,EU,Südzucker AG,Consumer Defensive,Packaged Foods
+T,US,AT&T Inc.,Communication Services,Telecom Services
 TAP,US,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers
 TDW,US,Tidewater Inc.,Energy,Oil & Gas Equipment & Services
 TEF.MC,EU,"Telefónica, S.A.",Communication Services,Telecom Services
@@ -479,6 +485,7 @@ UHS,US,"Universal Health Services, Inc.",Healthcare,Medical Care Facilities
 UIS,US,Unisys Corporation,Technology,Information Technology Services
 UMI.BR,EU,Umicore SA,Industrials,Waste Management
 UNH,US,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans
+UNM,US,Unum Group,Financial Services,Insurance - Life
 UNP,US,Union Pacific Corporation,Industrials,Railroads
 UPBD,US,"Upbound Group, Inc.",Technology,Software - Application
 UPS,US,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics

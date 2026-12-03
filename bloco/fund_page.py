@@ -8,6 +8,8 @@ from bloco.ui import CODE_SVG, GOLD, PDF_SVG, READONLY_SELECT, REPO_URL, anchor,
 SECTIONS = {'overview': 'Overview', 'performance': 'Performance', 'risks': 'Key Risks', 'key-facts': 'Key Facts',
             'portfolio': 'Portfolio', 'taxes': 'Taxes', 'holdings': 'Holdings', 'scenarios': 'Scenarios',
             'literature': 'Literature'}
+# Published prospectuses by fund code; funds without one show a note instead of a link
+PROSPECTUS = {'GEEG': f'{REPO_URL}/blob/main/assets/Group_R.pdf'}
 PDF = svg_img(PDF_SVG, 18, 22)
 PDF_BIG = svg_img(PDF_SVG, 40, 49)
 CODE = svg_img(CODE_SVG, 18, 22)
@@ -68,7 +70,9 @@ def render(fund):
 <div class="br-stat"><b>NAV total return</b><small>{last:%b %d, %Y}</small><span class="v">YTD: {pct(ytd)}</span></div>
 </div>""")
     with right:
-        st.html(f'<div class="br-docs"><a href="#literature">{PDF} Prospectus</a>'
+        doc = PROSPECTUS.get(info['code'])
+        link = f'href="{doc}" target="_blank" rel="noopener"' if doc else 'href="#literature"'
+        st.html(f'<div class="br-docs"><a {link}>{PDF} Prospectus</a>'
                 f'<a href="{REPO_URL}" target="_blank" rel="noopener">{CODE} Repository</a></div>')
 
     anchor('overview', '')
@@ -271,7 +275,11 @@ unfavourable, moderate and favourable scenarios from historical return windows i
             '<p class="br-p">The stress scenario shows what you might get back in extreme market circumstances.</p>')
 
     anchor('literature', 'Literature')
-    st.html(f'<div class="br-doc">{PDF_BIG}<span>{info["name"]}: Prospectus '
-            f'<span class="br-note">(coming soon)</span></span></div>'
+    doc = PROSPECTUS.get(info['code'])
+    prospectus = (f'<a class="br-doc" href="{doc}" target="_blank" rel="noopener">{PDF_BIG}<span>{info["name"]}: Prospectus, '
+                  f'30 June 2026</span></a>' if doc else
+                  f'<div class="br-doc">{PDF_BIG}<span>{info["name"]}: Prospectus '
+                  f'<span class="br-note">(not published: the report covers Global Equity Early Growth only)</span></span></div>')
+    st.html(prospectus +
             f'<a class="br-doc" href="{REPO_URL}" target="_blank" rel="noopener">{CODE_BIG}<span>Repository: code and data on GitHub</span></a>')
     footer()

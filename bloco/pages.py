@@ -27,11 +27,11 @@ def products():
 
 # Edit the team here: (name, role in the project). The page builds the table from this list.
 TEAM = [
-    ('Catarina Soares', 'Coordination, prospectus and submission'),
+    ('Ana Soares', 'Coordination, prospectus and submission'),
     ('Rodrigo Caldeira', 'Data pipeline and backtest'),
     ('Mariana Fernandes', 'Performance and risk measures'),
-    ('Maria Albuquerque', 'Client profile, strategy rationale and risks'),
-    ('Tiago Lopes', 'Website and reproducibility'),
+    ('Maria Peralta', 'Client profile, strategy rationale and risks'),
+    ('Tiago Baptista Lopes', 'Website and reproducibility'),
 ]
 
 PRINCIPLES = [

@@ -5,7 +5,7 @@ Financial Modeling (2270), Nova School of Business and Economics – Group R
 BlocoRocha is a fictional asset manager. We design two rules-based global equity funds for a euro-based retail investor, backtest them in Python and present them in an investor prospectus and a website.
 
 - **Website (Streamlit):** https://bloco-rocha-rvpcytzk7lvs5rokcgcafr.streamlit.app/
-- **Notebook submitted with the prospectus:** [`notebooks/A07_momentum_growth_filter.ipynb`](notebooks/A07_momentum_growth_filter.ipynb). Notebooks A01–A06 are earlier versions, kept for the record.
+- **Notebook submitted with the prospectus:** [`notebooks/A08_negative_equity_exit.ipynb`](notebooks/A08_negative_equity_exit.ipynb). Notebooks A01–A07 are earlier versions, kept for the record.
 
 ## Target client
 

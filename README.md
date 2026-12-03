@@ -53,7 +53,7 @@ The website reads the files in `app_data/`, which the notebook writes (Section 9
 
 | Path | Content |
 |---|---|
-| `notebooks/` | Backtest notebooks; A07 is the final version |
+| `notebooks/` | Backtest notebooks; A08 is the final version |
 | `app.py`, `bloco/` | Streamlit website |
 | `app_data/` | Data exported by the notebook for the website (derived series only, no raw Compustat data) |
 | `assets/`, `.streamlit/` | Logo and website theme |
